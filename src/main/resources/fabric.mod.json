@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "enchantedtooltips",
+  "version": "${version}",
+  "name": "Enchanted ToolTips (UNOFFICIAL)",
+  "description": "Enhanced, enchantment info in Tool Tips",
+  "authors": [
+    "kyrptonaught"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Enchanted-ToolTips-1.21.1-Fabric-Port"
+  },
+  "license": "MIT",
+  "icon": "assets/enchantedtooltips/icon.png",
+  "environment": "client",
+  "mixins": [
+    {
+      "config": "net.kyrptonaught.enchantedtooltips.json",
+      "environment": "client"
+    }
+  ],
+  "entrypoints": {
+    "client": [
+      "net.kyrptonaught.enchantedtooltips.EnchantedToolTipMod"
+    ],
+    "modmenu": [
+      "net.kyrptonaught.enchantedtooltips.config.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "kyrptconfig": "*"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}

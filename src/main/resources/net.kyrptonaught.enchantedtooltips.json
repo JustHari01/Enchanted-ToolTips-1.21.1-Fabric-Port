@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "net.kyrptonaught.enchantedtooltips.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ItemStackMixin",
+    "VisibilityAccessor",
+    "EnchantingScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
